@@ -1,0 +1,66 @@
+Primero, me disculpo por no terminar el trabajo, no me dio el tiempo,
+
+Me falto hacer:
+-una function/endpoint para buscar mascotas por muchos atributos
+-mejorar la function obtener por id para que le muestre al usuario solicitante sus propios objetos privado, que solo el deberia poder ver
+-Toda la parte de la pagina con vue
+
+lo lamento
+
+Lo del paso 4 de mas adelante de dividir la prueba de paginas, es porque no se puede listar ni buscar una pagina si esta no tiene su respectiva caja(objeto con configuracion estetica de caja de comentarios)
+
+Este es un instructivo/prueba para hacer funcionar la API, despues de iniciar uvicorn, en la direccion http://127.0.0.1:8000/docs#
+
+-Paso 1: usuarios V
+	- Crear 4 usuarios
+		-1 privado, 3 publicos
+	-Eliminar un usuario publico
+	-Provar los metodo obtener lista, haciendo login con un usuario publico, como con uno privado
+	-Provar los metodo obtener usuario, buscar usuario publico y privado
+	-provar el resto de los metodos
+	
+-Paso 2: mascotas V
+	- Crear 4 mascotas
+		-1 privado, 3 publicos
+		- asignar cada uno a un usuario
+	-Eliminar un mascota publico
+	-Provar los metodo obtener lista, haciendo login con dueno de la mascota privada, y con otro usuario 
+	-Provar los metodo obtener mascota, buscar usuario publico y privado
+	-provar el resto de los metodos
+
+-Paso 3: archivos V
+	- Crear 4 archivos
+		-1 privado, 3 publicos
+		- asignar cada uno a un mascota
+	-Eliminar un archivo publico
+	-Provar los metodo obtener lista, haciendo login con dueno del archivo privada, y con otro usuario 
+	-Provar los metodo obtener archivo, buscar usuario publico y privado
+	-provar el resto de los metodos
+
+-Paso 4: paginas 1/3 V
+	- Crear 4 paginas
+		-1 privado, 3 publicos
+		- asignar cada uno a un mascota
+
+-Paso 5: caja V
+	- Crear 4 cajas
+		- asignar cada uno a un pagina
+	-Eliminar una
+	-volver a crear la caja eliminada para la misma pagina
+	-provar el resto de los metodos
+
+-Paso 6: paginas 2/3 V
+	-Eliminar un pagina publico
+	-Provar los metodo obtener lista, haciendo login con dueno del pagina privada, y con otro usuario
+	-Provar los metodo obtener archivo, buscar usuario publico y privado
+	-provar el resto de los metodos
+
+-Paso 7: comentarios
+	- Crear 4 comentarios
+		-1 privado, 3 publicos
+		- asignar cada uno a un comentario
+	-Eliminar un comentario publico
+	-Provar los metodo obtener lista, haciendo login con dueno del archivo privada, y con otro usuario
+	-Provar los metodo obtener archivo, buscar usuario publico y privado
+	-provar el resto de los metodos
+
